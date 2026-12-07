@@ -1,0 +1,5 @@
+# Evita que se listen carpetas y protege archivos internos
+Options -Indexes
+<FilesMatch "\.(sql|md|ejemplo)$">
+    Require all denied
+</FilesMatch>

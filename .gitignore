@@ -1,0 +1,5 @@
+includes/config.local.php
+Imagenes/perfiles/*
+!Imagenes/perfiles/.htaccess
+!Imagenes/perfiles/.gitkeep
+.DS_Store
